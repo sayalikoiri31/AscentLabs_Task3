@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapid Fire - Quiz Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>⚡ Rapid Fire Quiz</h1>
+            <p>Test your knowledge and beat the timer!</p>
+        </header>
+
+        <main class="quiz-box">
+
+            <div class="quiz-info">
+                <span id="question-count">Question 1 of 10</span>
+                <span id="timer">⏱ 60s</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question">Question will appear here</h2>
+
+            <div id="options" class="options"></div>
+
+            <p id="feedback" aria-live="polite"></p>
+
+            <button id="next-btn" disabled>Next Question</button>
+
+            <section id="result" hidden>
+                <h2>Quiz Completed! 🎉</h2>
+                <p id="final-score"></p>
+                <p id="final-message"></p>
+                <button id="restart-btn">Restart Quiz</button>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Think fast. Answer smart. ✨</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
